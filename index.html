@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Compra KS Tweak - Ottimizzazione Gaming</title>
+  <style>
+    body {
+      background-color: #000;
+      color: #0f0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .logo {
+      max-width: 200px;
+      height: auto;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      margin-bottom: 0.3em;
+    }
+    p.lead {
+      font-size: 1.2rem;
+      margin-bottom: 2em;
+      color: #6f6;
+    }
+    .container {
+      background-color: #111;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px #0f0a;
+      max-width: 400px;
+      width: 100%;
+      text-align: center;
+    }
+    input[type="submit"],
+    button {
+      background-color: #0f0;
+      border: none;
+      color: #000;
+      font-weight: 700;
+      font-size: 1.1rem;
+      padding: 15px 25px;
+      margin: 10px 0;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      width: 100%;
+    }
+    input[type="submit"]:hover,
+    button:hover {
+      background-color: #00ff00cc;
+    }
+    a.discord-link {
+      display: inline-block;
+      margin-top: 20px;
+      font-weight: 700;
+      color: #0f0;
+      text-decoration: none;
+      border: 2px solid #0f0;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+    }
+    a.discord-link:hover {
+      background-color: #0f0;
+      color: #000;
+    }
+    footer {
+      margin-top: auto;
+      padding: 15px 10px;
+      font-size: 0.9rem;
+      color: #0a0;
+    }
+  </style>
+</head>
+<body>
+  <!-- Logo -->
+  <img src="https://i.imgur.com/SjA7ehS.png" alt="Logo KS Tweak" class="logo" />
+
+  <h1>KS Tweak</h1>
+  <p class="lead">Ottimizzazione Gaming avanzata - Compra e scarica subito</p>
+
+  <div class="container">
+    <!-- PayPal Buy Now Button -->
+    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+      <input type="hidden" name="business" value="vndrinho@gmail.com" />
+      <input type="hidden" name="cmd" value="_xclick" />
+      <input type="hidden" name="item_name" value="KS Tweak - Ottimizzazione Gaming" />
+      <input type="hidden" name="amount" value="10.00" />
+      <input type="hidden" name="currency_code" value="EUR" />
+      <input type="hidden" name="return" value="https://mega.nz/file/lCdQxDyL#dCSTKo-YT_dHxV3kru_JAAJK6jqLZa2qeuDquiUY6YE" />
+      <input type="hidden" name="cancel_return" value="https://kstweaksss.io/kstweaks/" />
+      <input type="submit" value="Paga con PayPal" />
+    </form>
+
+    <!-- Showcase Button -->
+    <button id="showcase-btn">Showcase</button>
+
+    <!-- Link Discord -->
+    <a href="https://discord.com/users/kasaltier1" class="discord-link" target="_blank" rel="noopener noreferrer">
+      Contattami su Discord: kasaltier1
+    </a>
+  </div>
+
+  <footer>
+    &copy; 2025 KS Tweak - Tutti i diritti riservati
+  </footer>
+
+  <script>
+    const showcaseBtn = document.getElementById('showcase-btn');
+    showcaseBtn.addEventListener('click', () => {
+      alert('Showcase non ancora disponibile, inviami il video!');
+    });
+  </script>
+</body>
+</html>
